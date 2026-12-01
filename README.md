@@ -20,12 +20,13 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 14 04 57" src="https://github.com/user-attachments/assets/b21ff29f-5547-48f4-bdfd-9c37306e1a79" />
+![Uploading Screenshot_01 (2).png…]()
 
 
 
 ## TestBench Program
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 14 04 57 (1)" src="https://github.com/user-attachments/assets/1425f2e4-d3d3-423e-a713-985182906884" />
+![Uploading Screenshot_02.png…]()
+
 
 
 
